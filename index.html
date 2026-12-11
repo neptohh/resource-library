@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Resource Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Resource Library</h1>
+    <p class="subtitle">Helpful links for our team, tagged by topic.</p>
+
+    <div class="controls">
+      <label>
+        Filter by tag
+        <select id="tagFilter">
+          <option value="all">All tags</option>
+        </select>
+      </label>
+      <label>
+        Search by title
+        <input id="search" type="text" placeholder="Type to search...">
+      </label>
+    </div>
+
+    <ul id="resourceList"></ul>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
