@@ -13,7 +13,6 @@ const resources = [
 const tagFilter = document.getElementById("tagFilter");
 const searchBox = document.getElementById("search");
 const list = document.getElementById("resourceList");
-const resourceCount = document.getElementById("resourceCount");
 
 function fillTagMenu() {
   const tags = [...new Set(resources.flatMap(r => r.tags))].sort();
@@ -36,9 +35,6 @@ function getVisibleResources() {
 
 function render() {
   const visible = getVisibleResources();
-  const noun = visible.length === 1 ? "resource" : "resources";
-  resourceCount.textContent = `Showing ${visible.length} ${noun}`;
-
   list.innerHTML = "";
   for (const r of visible) {
     const item = document.createElement("li");
